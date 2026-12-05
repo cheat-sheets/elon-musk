@@ -6,15 +6,34 @@
 - [Quotes](#quotes)
 - [Starship Flights](#starship-flights)
 - [Tesla Earning Calls](#tesla-earning-calls)
+- [SpaceX Earning Calls](#spacex-earning-calls)
 
 # Interviews
 
 ## 2026
 
+- 2026-12-03: [2026 Annual Shareholder Meeting | Tesla](https://www.youtube.com/watch?v=HuN0vGI3xok)
+- 2026-12-01: [Tablet Magazine — Elon Musk on God, AI and the Future of Humanity](https://www.youtube.com/watch?v=-c2zvob2TN0)
+- 2026-11-18: [TomorrowX Summit — Elon Musk on Why the Future Should Make You Glad to Be Alive](https://www.youtube.com/watch?v=DY8clym2-jQ)
+- 2026-11-18: [DealBook Summit 2026 — Andrew Ross Sorkin Interviews Elon Musk](https://www.youtube.com/watch?v=zWeT91uH7LI)
+- 2026-11-06: [Elon Musk & Ron Baron at the Baron Investment Conference 2026](https://www.youtube.com/watch?v=ir-DFO_5yPw)
+- 2026-10-20: [The Builders with Walter Isaacson — Elon Musk on the End of Work, the Death of Money and AI](https://www.youtube.com/watch?v=AQnwQHMnCrE)
+- 2026-10-15: [Tesla Roadster Event](https://www.youtube.com/watch?v=qt5p-_tE8d0)
+- 2026-10-10: [X Takeover 2026 — Elon Musk: What Comes Next for Humanity](https://www.youtube.com/watch?v=tUHHZsN7tPM)
+- 2026-09-29: [Elon Musk, Jensen Huang and Tom Brown Discuss the AI Revolution](https://www.youtube.com/watch?v=388P7IFSpwE)
+- 2026-09-25: [CGTN: Exclusive CMG Interview with Elon Musk](https://www.youtube.com/watch?v=34-5wOGmCKc)
+- 2026-09-15: [All-In Podcast — Elon Musk & Gwynne Shotwell on AI Risks, Starship, Terafab and a SpaceX/Tesla Merger](https://www.youtube.com/watch?v=iwBOQeFPAwg)
+- 2026-09-01: [Elon Musk Speaks at the G20 Innovation Ministerial Summit in North Carolina](https://www.youtube.com/watch?v=2lvVEVat_ok)
+- 2026-08-11: [SpaceX Company Update 2026](https://www.youtube.com/watch?v=kwNyUTH0asI)
+- 2026-07-23: [The Economist — Full-Length Interview with Elon Musk](https://www.youtube.com/watch?v=XuoqKYxDHVc)
 - 2026-07-08: [The Sean Hannity Show — Elon Musk interviewed by Gov. Greg Abbott](https://www.youtube.com/watch?v=eKg-nFDIPkQ)
+- 2026-06-12: [SpaceX IPO — Elon Musk's Speech Before Ringing the Nasdaq Bell](https://www.youtube.com/watch?v=tfnqnxY-zog)
 - 2026-06-08: [SpaceX Technical Talk: AI Satellites at Scale](https://www.youtube.com/watch?v=yG5Quo6xA74)
 - 2026-05-18: [Forbes: Elon Musk's First Interview Since Jury Rejected Claim Against OpenAI](https://www.forbes.com/video/1862ac5a-787c-4d47-ab91-a360708e5f99/elon-musks-first-interview-since-jury-rejected-claim-against-altmans-openai/)
+- 2026-05-18: [Live Interview with Elon Musk at the International Smart Mobility Summit 2026 (Tel Aviv)](https://www.youtube.com/watch?v=NgsUPJBNZcc)
+- 2026-03-21: [Terafab Reveal (Tesla & SpaceX)](https://www.youtube.com/watch?v=HW6O3k6QqQc)
 - 2026-03-18: [Elon Musk at the Abundance Summit](https://www.youtube.com/watch?v=N5KCm_55xeQ)
+- 2026-02-10: [xAI All-Hands Meeting](https://www.youtube.com/watch?v=HD_SiJDWPcQ)
 - 2026-02-05: [Dwarkesh Podcast — Elon Musk with Dwarkesh Patel and John Collison](https://www.youtube.com/watch?v=BYXbuik3dgA)
 - 2026-01-22: [Conversation with Elon Musk at the World Economic Forum Annual Meeting](https://www.youtube.com/watch?v=IgifEgm1-e0)
 - 2026-01-13: [Bloomberg: Elon Musk on Making “Star Trek Real”](https://www.bloomberg.com/news/videos/2026-01-13/elon-musk-we-want-to-make-star-trek-real-video)
@@ -316,9 +335,14 @@ try to be creative, you have to think until your brain hurts." - https://x.com/i
 - IFT-10 — 2025-08-26: [X](https://x.com/SpaceX/status/1960179929204596907)
 - IFT-11 — 2025-10-13: [X](https://x.com/SpaceX/status/1972798064403357887)
 - IFT-12 — 2026-05-22: [X](https://x.com/i/broadcasts/1pKkOykQRgNKj)
+- IFT-13 — 2026-07-24: [YouTube](https://www.youtube.com/watch?v=Ew0Xu1RT8oc)
+- IFT-14 — 2026-09-28: [X](https://x.com/SpaceX/status/2104545486313247031)
+- IFT-15 — 2026-11-13: [X](https://x.com/i/broadcasts/2brajgZlOKRMka) | [YouTube](https://www.youtube.com/watch?v=Ei8iOKB_zFw)
 
 # Tesla Earning Calls
 
+- 2026-Q3: [Tesla Q3 2026 Financial Results and Q&A Webcast](https://www.youtube.com/watch?v=tFezqXBF-gw)
+- 2026-Q2: [Tesla Q2 2026 Financial Results and Q&A Webcast](https://www.youtube.com/watch?v=9H5y9Uag8AA)
 - 2026-Q1: [Tesla Q1 2026 Financial Results and Q&A Webcast](https://www.youtube.com/watch?v=qO7T5zgRvXM)
 - 2025-Q4: [Tesla Q4 and Full Year 2025 Financial Results and Q&A Webcast](https://www.youtube.com/watch?v=oK0UZEE9GPo)
 - 2025-Q3: [Tesla Q3 2025 Financial Results and Q&A Webcast](https://www.youtube.com/watch?v=GQ9S7xbkGAY)
@@ -365,6 +389,11 @@ try to be creative, you have to think until your brain hurts." - https://x.com/i
 - 2022-Q4: [Tesla Q4 and full year 2022 Financial Results and Q&A Webcast](https://www.youtube.com/watch?v=BgbF4ZqTxTc) 
 - 2022-Q3: [Tesla Q3 2022 Financial Results and Q&A Webcast](https://www.youtube.com/watch?v=7FUMrHyStf0) 
 - [Full list](https://ir.tesla.com/#quarterly-disclosure)
+
+# SpaceX Earning Calls
+
+- 2026-Q3: [SpaceX Q3 2026 Financial & Operational Results and Flight 15 Plans](https://www.youtube.com/watch?v=lVNHybwudXI)
+- 2026-Q2: [SpaceX Q2 2026 Earnings Call](https://www.youtube.com/watch?v=rz7B8fgY06c)
 
 # References
 
