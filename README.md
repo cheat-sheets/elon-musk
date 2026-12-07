@@ -12,6 +12,7 @@
 
 ## 2026
 
+- 2026-12-06: [Conversation with Elon Musk and Tim Pool](https://x.com/elonmusk/status/2129758091801460980)
 - 2026-12-03: [2026 Annual Shareholder Meeting | Tesla](https://www.youtube.com/watch?v=HuN0vGI3xok)
 - 2026-12-01: [Tablet Magazine — Elon Musk on God, AI and the Future of Humanity](https://www.youtube.com/watch?v=-c2zvob2TN0)
 - 2026-11-18: [TomorrowX Summit — Elon Musk on Why the Future Should Make You Glad to Be Alive](https://www.youtube.com/watch?v=DY8clym2-jQ)
